@@ -1,17 +1,17 @@
 {
     "variants": {
         "p2": {
-            "fw_url": "https://tube0013.github.io/tube_gateways/docs/firmware/cc_firmware/beta/CC1352P2_CC2652P_launchpad_coordinator_20261207.hex",
+            "fw_url": "https://tube0013.github.io/tube_gateways/firmware/cc_firmware/beta/CC1352P2_CC2652P_launchpad_coordinator_20261207.hex",
             "md5": "a7d62a0f748dd2ee602f4eee9a027054",
             "size": "511987",
             "baudrate": 115200
         },
         "p7": {
-            "fw_url": "https://tube0013.github.io/tube_gateways/docs/firmware/cc_firmware/beta/CC1352P7_coordinator_20261207.hex",
-            "md5": "CC1352P7_coordinator_20261207.hex",
+            "fw_url": "https://tube0013.github.io/tube_gateways/firmware/cc_firmware/beta/CC1352P7_coordinator_20261207.hex",
+            "md5": "7ced72fdac2df621fb64918eea0f01fc",
             "size": "511058",
             "baudrate": 115200
         }
     },
-    "version": "20250321"
+    "version": "20261207"
 }
